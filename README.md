@@ -1,148 +1,57 @@
-<h1 align="center">Hi 👋, I'm Abhishek S</h1>
-<h3 align="center">Full Stack Developer | B.Tech CSE Student | Software Engineering Enthusiast</h3>
+# Hi 👋, I'm Abhishek S
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React+%7C+Node.js+%7C+PostgreSQL;Building+Production-Ready+Applications;Always+Learning+New+Technologies" alt="Typing SVG" />
-</p>
+**Full stack developer who also builds ML and geospatial tools.**
+Third-year B.Tech CSE student at SRM Institute of Science and Technology, Ramapuram, Chennai.
 
----
-
-## 👨‍💻 About Me
-
-- 🎓 B.Tech Computer Science Engineering Student
-- 💻 Passionate about Full Stack Web Development
-- 🚀 Building production-ready web applications
-- 🌱 Currently learning **React, TypeScript, Express.js, PostgreSQL & Prisma**
-- 🎯 Aspiring Software Engineer at a Product-Based Company
-- 📷 Photography Enthusiast
+[LinkedIn](https://www.linkedin.com/in/abhishek-s-149762342/) · [Email](mailto:abhishajidav10@gmail.com)
 
 ---
 
-## 🌟 Featured Projects
+## About me
 
-### 🚀 [Kanban Board](https://github.com/abhi-git06/kanban-board)
-**Tech:** React • TypeScript • Express.js • PostgreSQL • Prisma • Tailwind CSS
-
-Production-ready Trello-inspired Kanban application featuring authentication, drag-and-drop task management, dashboards, and collaborative workspace support.
-
----
-
-### 🌊 [Chennai Flood Vulnerability Index](https://github.com/abhi-git06/TAMILNADU-FLOOD-VULNERABILITY-INDEX)
-**Tech:** JavaScript • GIS • Satellite Imagery
-
-Interactive dashboard for analyzing and visualizing coastal flood vulnerability across Tamil Nadu using geospatial data and satellite imagery.
+- 🛰️ Interned at M.S. Swaminathan Research Foundation, working on geospatial and remote sensing
+- 📄 Co-authored [Blockchain-Based Agricultural Supply Chain Tracking System](https://doi.org/10.1051/itmconf/20269004004) (IC3AID 2026, ITM Web of Conferences)
+- 🎓 CGPA 9.49 · NPTEL certified in DBMS and Java
+- 🔍 Looking for software engineering internships
+- 📷 Into photography
 
 ---
 
-### 🎓 [Scholarship Track Portal](https://github.com/abhi-git06/SAIRAM-SCHOLARSHIP-TRACK-PORTAL)
-**Tech:** MERN Stack • MongoDB • Express.js • React • Node.js
+## Featured projects
 
-A web platform that helps students discover, apply for, and track scholarships through personalized eligibility matching.
+### 🌊 [Chennai Flood Vulnerability Index](https://github.com/abhi-git06/TAMILNADU-FLOOD-VULNERABILITY-INDEX) · [Live demo](https://chennai-flood-vulnerability-index.vercel.app)
+WebGIS dashboard for exploring flood vulnerability, with simulation and compare modes. Built during my MSSRF internship.
+`React` `Leaflet` `Node.js` `Express` `Google Earth Engine`
 
----
+### 🤟 EchoSign
+Real-time Indian Sign Language recognition, built with a team at a hackathon. I trained the model: a Random Forest over MediaPipe hand landmarks, 26 alphabet classes, 99.95% accuracy on a 50,859-sample dataset.
+`Python` `MediaPipe` `scikit-learn`
 
-### 🤝 [NGO Donation Utilization Transparency System](https://github.com/abhi-git06/NGO-DONATION-UTILIZATION-AND-TRANSPARENCY-SYSTEM)
-**Tech:** Node.js • Express.js • PostgreSQL
+### 🚗 [Garage Management System](https://github.com/abhi-git06/GARAGE-WHATSAPP-BOT)
+Client project for a car service centre in Trichy district: WhatsApp booking, service tracking and billing. I lead the team and build the bot.
+`Node.js` `Express` `PostgreSQL` `Flutter` `Twilio`
 
-A donation transparency platform for NGOs to monitor fund allocation, improve accountability, and provide detailed utilization reports.
+### 📋 [Kanban Board](https://github.com/abhi-git06/kanban-board)
+Trello-style task board with JWT authentication and drag-and-drop.
+`React` `TypeScript` `Express` `Prisma` `PostgreSQL`
 
----
+### 🌫️ PM2.5 and Electricity Prediction
+Compared five models across 28 Tamil Nadu cities with a time-based train/test split. XGBoost performed best.
+`Python` `XGBoost` `Streamlit`
 
-### 🚗 [Garage WhatsApp Bot](https://github.com/abhi-git06/GARAGE-WHATSAPP-BOT)
-**Tech:** JavaScript • WhatsApp API
-
-An automated WhatsApp chatbot for garage service bookings, appointment scheduling, and customer status updates.
-
----
-
-### 🌍 [ASR Holidaz Website](https://github.com/abhi-git06/ASR-HOLIDAZ-WEBSITE)
-**Tech:** React • JavaScript
-
-A modern travel website featuring tour packages, vehicle listings, and an admin dashboard for managing travel services.
-
----
-
-## 🛠 Tech Stack
-
-### Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=js,ts,java,cpp,html,css" />
-</p>
-
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind" />
-</p>
-
-### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" />
-</p>
-
-### Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
-</p>
+### More
+- [NGO Donation Transparency System](https://github.com/abhi-git06/NGO-DONATION-UTILIZATION-AND-TRANSPARENCY-SYSTEM): public dashboard and admin panel (team project)
+- [Scholarship Track Portal](https://github.com/abhi-git06/SAIRAM-SCHOLARSHIP-TRACK-PORTAL): scholarship discovery and tracking (MERN)
+- [ASR Holidaz](https://github.com/abhi-git06/ASR-HOLIDAZ-WEBSITE): travel website with an admin dashboard
 
 ---
 
-## 🌱 Currently Learning
+## Tech stack
 
-- Full Stack Development
-- Backend Architecture
-- PostgreSQL
-- Prisma ORM
-- REST APIs
-- System Design
-- Data Structures & Algorithms
+<img src="https://skillicons.dev/icons?i=js,ts,java,python,cpp,html,css" alt="JavaScript, TypeScript, Java, Python, C++, HTML, CSS" />
+<br />
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,flutter" alt="React, Vite, Tailwind, Node.js, Express, Flutter" />
+<br />
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,git,github,postman" alt="PostgreSQL, MongoDB, Prisma, Git, GitHub, Postman" />
 
----
-
-## 🎯 2026 Goals
-
-- ✅ Build 10+ production-ready projects
-- 🚀 Master Full Stack Development
-- 📚 Strengthen Data Structures & Algorithms
-- 🤝 Contribute to Open Source
-- 💼 Secure a Software Engineering Internship
-- 🏆 Crack a Product-Based Company
-
----
-
-## 🔥 GitHub Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=abhi-git06&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhi-git06&theme=tokyo-night" />
-</p>
-
----
-
-## 📫 Connect With Me
-
-- 💼 **GitHub:** https://github.com/abhi-git06
-- 💼 **LinkedIn:** https://www.linkedin.com/in/abhishek-s-149762342/
-- 📧 **Email:** abhishajidav10@gmail.com
-
----
-
-<p align="center">
-  <i>"Turning ideas into scalable software, one commit at a time."</i>
-</p>
+**Currently working on:** system design, data structures and algorithms, backend architecture
